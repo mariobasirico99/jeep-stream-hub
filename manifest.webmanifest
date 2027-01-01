@@ -1,0 +1,9 @@
+{
+  "name":"Jeep Stream Hub",
+  "short_name":"Jeep Hub",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#101315",
+  "theme_color":"#171b1a",
+  "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]
+}
